@@ -35,3 +35,8 @@ library only.
   won 6/6 and was confirmed on a re-judged, reordered pass.
 - Final check before submitting: 148 characters, inside the
   160-character gate, and "I was number seven" still lands last.
+- Editor's pass (coordinator, 2026-12-25): kept the dialogue
+  opening and the apology to the empty plate -- deadpan logic,
+  a flicker of guilt, and the Christmas-only family membership
+  are the three hooks the brief rewards, in that order. The
+  entrypoint was rewritten to assert the character gate.
